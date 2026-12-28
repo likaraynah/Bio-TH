@@ -1,45 +1,48 @@
-<div align="center">
+<p align="center">
+  <a href="https://likaraynah.github.io/Bio-TH/"><img src="public/favicon.svg" width="96" alt="Bio-TH logo"></a>
+</p>
 
-# Bio-TH · ลิงก์ในไบโอ
+<h1 align="center">Bio-TH</h1>
 
-**หน้า Link-in-Bio ส่วนตัวแบบ Mobile-first รวมโปรไฟล์ ลิงก์แนะนำ และโซเชียลไว้ในที่เดียว**
-*A mobile-first personal link-in-bio page with profile, featured links, socials, and theme toggle.*
+<p align="center">
+  <em>ลิงก์ทั้งหน้าไบโอ จบในหน้าเดียว แก้เองได้ในเบราว์เซอร์</em>
+</p>
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://likaraynah.github.io/Bio-TH/)
-![React 19](https://img.shields.io/badge/React%2019-0F172A?style=for-the-badge&logo=react&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-0F172A?style=for-the-badge&logo=vite&logoColor=white)
+<p align="center">
+  <a href="https://likaraynah.github.io/Bio-TH/"><img src="https://img.shields.io/badge/Live%20Demo-Bio-TH-111111?style=flat-square" alt="Live Demo"></a>
+  <img src="https://img.shields.io/badge/React-19-React%2019-111111?style=flat-square" alt="React-19">
+  <img src="https://img.shields.io/badge/TypeScript-TypeScript-111111?style=flat-square" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Vite-Vite-111111?style=flat-square" alt="Vite">
+</p>
 
-</div>
+<p align="center">
+  <a href="https://likaraynah.github.io/Bio-TH/"><img src="assets/screenshot.png" width="880" alt="หน้า Bio-TH: รูปโปรไฟล์ ชื่อ ประวัติสั้น ๆ ลิงก์แนะนำ 6 รายการ และแถวไอคอนโซเชียล"></a>
+</p>
 
-## 🔗 Live Demo
+<p align="center">
+  <strong>ไม่มีแบ็กเอนด์ ไม่มีบัญชี ไม่มีฐานข้อมูล · ทุกอย่างอยู่ใน <code>localStorage</code> ของเบราว์เซอร์คุณ</strong>
+</p>
 
-**[https://likaraynah.github.io/Bio-TH/](https://likaraynah.github.io/Bio-TH/)**
+---
 
-## ✨ ฟีเจอร์หลัก (Features)
+## คืออะไร
 
-- โปรไฟล์พร้อมรูป ชื่อที่แสดง และประวัติสั้น ๆ
-- ลิงก์แนะนำพร้อมคำอธิบายสั้น ๆ และไอคอนให้เลือก (พอร์ตโฟลิโอ, GitHub, บันทึก, โปรเจกต์, อีเมล, ลิงก์, เว็บไซต์, โค้ด, รูปภาพ, หนังสือ)
+Bio-TH คือหน้า Link-in-Bio ส่วนตัวแบบ Mobile-first รวมรูปโปรไฟล์ ชื่อ ประวัติสั้น ๆ ลิงก์แนะนำ และไอคอนโซเชียลไว้ในหน้าเดียว เหมาะกับลิงก์ในไบโอของ Instagram, TikTok หรือ X
+
+A personal link-in-bio page. Edit it in the browser, keep it in `localStorage`.
+
+## ฟีเจอร์
+
+- โปรไฟล์พร้อมรูป ชื่อที่แสดง และประวัติสั้น ๆ ถ้าไม่มีรูป จะแสดงอักษรย่อจากชื่อแทน (ข้ามสระหน้าของภาษาไทย)
+- ลิงก์แนะนำพร้อมคำอธิบายสั้น ๆ และไอคอนให้เลือก 10 แบบ
 - แถวไอคอนโซเชียล: GitHub, X, Instagram, YouTube, LinkedIn และอีเมล
-- ปุ่ม **ปรับแต่ง** สำหรับแก้ชื่อ ประวัติ รูป ลิงก์ และโซเชียล เพิ่ม ลบ และเลื่อนลำดับขึ้น/ลงได้
-- ตั้งรูปโปรไฟล์จากลิงก์ หรืออัปโหลดรูปจากเครื่อง
-- แก้ค่าเริ่มต้นของโปรไฟล์ได้ใน `src/profile.ts`
-- สลับโหมดสว่าง/มืด จำค่าที่เลือกไว้ และใช้ค่าตามระบบเมื่อยังไม่เคยเลือก
-- เก็บข้อมูลใน `localStorage` ของเบราว์เซอร์ ไม่มีแบ็กเอนด์หรือบัญชีผู้ใช้
-- เลย์เอาต์ Mobile-first พร้อมฟอนต์ IBM Plex Sans และ IBM Plex Sans Thai
+- ปุ่ม **ปรับแต่ง** แก้ชื่อ ประวัติ รูป ลิงก์ และโซเชียล เพิ่ม ลบ และเลื่อนลำดับขึ้น/ลงได้
+- ตั้งรูปจากลิงก์ หรืออัปโหลดจากเครื่อง รูปที่อัปโหลดจะถูกครอปเป็นสี่เหลี่ยมจัตุรัสและย่อให้ด้านละไม่เกิน 512px
+- ปุ่ม **คืนค่าเริ่มต้น** กลับไปใช้โปรไฟล์ใน `src/profile.ts`
+- สลับโหมดสว่าง/มืด จำค่าที่เลือกไว้ และใช้ตามระบบถ้ายังไม่เคยเลือก
+- รับเฉพาะลิงก์ `http`, `https` และ `mailto` ลิงก์แบบอื่นจะไม่ถูกบันทึก
 
-## 🛠 เทคโนโลยีที่ใช้ (Tech Stack)
-
-| ส่วน | รายละเอียด |
-| --- | --- |
-| UI | React 19, React DOM |
-| ภาษา | TypeScript |
-| Build tool | Vite, `@vitejs/plugin-react` |
-| ฟอนต์ | `@fontsource/ibm-plex-sans`, `@fontsource/ibm-plex-sans-thai` |
-| Lint | oxlint |
-| ที่เก็บข้อมูล | `localStorage` |
-
-## 💻 การใช้งานในเครื่อง (Local Development)
+## เริ่มใช้งาน
 
 ต้องมี Node.js และ npm
 
@@ -59,9 +62,33 @@ npm run dev
 | `npm run preview` | เปิดดูไฟล์ที่ build แล้ว |
 | `npm run lint` | ตรวจโค้ดด้วย oxlint |
 
+อยากเปลี่ยนโปรไฟล์เริ่มต้นของเวอร์ชันที่ deploy แก้ที่ `src/profile.ts`
+
+## ทำงานอย่างไร
+
+React 19 + TypeScript + Vite ฟอนต์ IBM Plex Sans และ IBM Plex Sans Thai
+
+โปรไฟล์เก็บใน `localStorage` ที่คีย์ `linkbio.profile` และธีมที่ `linkbio.theme` ตอนโหลด ข้อมูลที่บันทึกไว้จะถูกตรวจรูปแบบก่อนใช้ ถ้าเสียหรืออ่านไม่ได้ จะกลับไปใช้ค่าเริ่มต้น
+
+ทุกครั้งที่ push ขึ้น `main` GitHub Actions จะ build และ deploy ไปที่ GitHub Pages
+
+## FAQ
+
+**ต้องสมัครสมาชิกไหม**
+ไม่ต้อง ไม่มีระบบสมาชิกให้สมัคร
+
+**แก้ในหน้าปรับแต่งแล้ว คนอื่นเห็นด้วยไหม**
+ไม่เห็น การแก้ไขอยู่ในเบราว์เซอร์ของคุณเท่านั้น ถ้าอยากให้ทุกคนเห็นค่าเริ่มต้นใหม่ ให้แก้ `src/profile.ts` แล้ว deploy
+
+**ใส่ลิงก์ `javascript:` ได้ไหม**
+ไม่ได้ แอปรับแค่ `http`, `https` และ `mailto`
+
+**ล้างข้อมูลเบราว์เซอร์แล้วเป็นอย่างไร**
+กลับไปเป็นโปรไฟล์เริ่มต้นจาก `src/profile.ts`
+
 ---
 
-<div align="center">
+<p align="center">
   <sub>
     <a href="https://likaraynah.github.io/likaraynah/">Portfolio</a>
     &nbsp;·&nbsp;
@@ -69,4 +96,4 @@ npm run dev
     &nbsp;·&nbsp;
     <a href="https://github.com/likaraynah">@likaraynah</a>
   </sub>
-</div>
+</p>
