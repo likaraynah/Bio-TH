@@ -73,7 +73,7 @@ export const defaultProfile: Profile = {
       id: 'portfolio',
       title: 'พอร์ตโฟลิโอ',
       subtitle: 'ผลงานที่คัดสรร',
-      url: 'https://example.com',
+      url: 'https://likaraynah.github.io/likaraynah/',
       icon: 'portfolio',
     },
     {
