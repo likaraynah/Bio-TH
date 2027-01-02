@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://likaraynah.github.io/Bio-TH/"><img src="assets/screenshot.png" width="880" alt="หน้า Bio-TH: รูปโปรไฟล์ ชื่อ ประวัติสั้น ๆ ลิงก์แนะนำ 6 รายการ และแถวไอคอนโซเชียล"></a>
+  <a href="https://likaraynah.github.io/Bio-TH/"><img src="|" width="880" alt="หน้า Bio-TH: รูปโปรไฟล์ ชื่อ ประวัติสั้น ๆ ลิงก์แนะนำ 6 รายการ และแถวไอคอนโซเชียล"></a>
 </p>
 
 <p align="center">
